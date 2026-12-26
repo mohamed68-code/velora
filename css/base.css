@@ -428,7 +428,6 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
 
 @media (max-width: 1080px) {
   .product-grid { grid-template-columns: repeat(3, 1fr); }
-  .cart-layout, .checkout-layout, .account-layout { grid-template-columns: 1fr; }
   .summary { position: static; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .two-col { grid-template-columns: 1fr; }
