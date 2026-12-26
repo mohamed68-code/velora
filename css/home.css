@@ -8,7 +8,7 @@
 
 .hero-copy { padding: clamp(40px, 6vw, 92px) clamp(24px, 5vw, 80px); display: flex; flex-direction: column; justify-content: center; }
 
-.hero-copy h1 { margin: 18px 0 22px; }
+.hero-copy h1 { margin: 18px 0 22px; font-size: clamp(2.2rem, 4.4vw, 3.8rem); }
 
 .hero-copy h1 em { font-style: italic; color: var(--clay); }
 
