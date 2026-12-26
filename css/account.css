@@ -35,3 +35,8 @@
   .account-nav button { border-left: 0; border-bottom: 2px solid transparent; white-space: nowrap; }
   .account-nav button.on { border-left: 0; border-bottom-color: var(--ink); }
 }
+
+@media (max-width: 1080px) {
+  .account-layout { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .account-layout > * { min-width: 0; }
+}
