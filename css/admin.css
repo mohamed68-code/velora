@@ -48,6 +48,8 @@ table.grid .num { font-variant-numeric: tabular-nums; }
 .drawer-panel h2 { font-size: 1.3rem; }
 @media (max-width: 1080px) {
   .admin-shell { grid-template-columns: minmax(0, 1fr); }
+  .panel-card { overflow-x: auto; }
+  .kpi .value { font-size: 1.4rem; }
   .admin-side { position: static; min-height: 0; min-width: 0; }
   .admin-side nav { flex-direction: row; overflow-x: auto; min-width: 0; -webkit-overflow-scrolling: touch; }
   .admin-side nav button { white-space: nowrap; }
