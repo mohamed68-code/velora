@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create an account · VELORA</title>
+<link rel="icon" href="img/atelier-wool-coat-camel.svg">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+  <div class="auth-layout">
+    <div class="auth-visual">
+      <img src="img/atelier-wool-coat-camel.svg" alt="">
+      <div class="quote">
+        <p>“Buy less. Choose well. Make it last.”</p>
+        <span class="eyebrow">VELORA · Winter 2026</span>
+      </div>
+    </div>
+    <div class="auth-form">
+      <div class="auth-box">
+        <span class="eyebrow">Join the studio</span>
+        <h1>Create an account</h1>
+        <p class="muted">Order history, saved addresses and a wishlist that stays put.</p>
+        <div class="form-error hide" id="auth-error"></div>
+        <form id="signup-form">
+          <div class="field"><label for="name">Full name</label><input id="name" autocomplete="name" required></div>
+          <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="password">Password</label><input id="password" type="password" autocomplete="new-password" required>
+            <p class="form-note">At least 8 characters, with a letter and a number. Passwords are hashed in your browser - the plain text is never stored.</p></div>
+          <button class="btn btn-block" type="submit" id="submit-btn">Create account</button>
+        </form>
+        <p class="auth-switch">Already have an account? <a href="login.html">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</main>
+<div id="site-footer"></div>
+<div id="cart-drawer"></div>
+<script src="js/data.js"></script>
+<script src="js/db.js"></script>
+<script src="js/seed.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8F3EA"/><stop offset="1" stop-color="#EEE4D3"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.40" cy="0.30" r="0.66">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fabric" x1="0.12" y1="0.02" x2="0.86" y2="1">
+      <stop offset="0" stop-color="#6d6f72"/><stop offset="0.42" stop-color="#3A3C40"/><stop offset="1" stop-color="#292a2d"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="26"/></filter>
+    <filter id="foldBlur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="12"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="7"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <clipPath id="clip"><path d="M300 300 L600 300 L612 372 L586 846 L492 846 L466 520 L434 520 L408 846 L314 846 L288 372 Z"/></clipPath>
+  </defs>
+  <rect width="900" height="1100" fill="url(#bg)"/>
+  <rect width="900" height="1100" fill="url(#glow)"/>
+  <g opacity="0.5">
+    <ellipse cx="450" cy="892" rx="270" ry="46" fill="#3a2e20" opacity="0.22" filter="url(#soft)"/>
+    <ellipse cx="450" cy="878" rx="150" ry="26" fill="#2b2116" opacity="0.28" filter="url(#soft)"/>
+  </g>
+  <g transform="">
+    <g clip-path="url(#clip)">
+      <rect x="0" y="0" width="900" height="1100" fill="url(#fabric)"/>
+      <g filter="url(#foldBlur)">
+      <path d="M340 400 L326 830" stroke="rgba(0,0,0,.09)" stroke-width="22"/>
+      <path d="M560 400 L574 830" stroke="rgba(0,0,0,.09)" stroke-width="22"/></g>
+      <rect x="0" y="0" width="900" height="1100" fill="url(#sheen)"/>
+      <rect x="0" y="0" width="900" height="1100" filter="url(#grain)" opacity="0.10"/>
+    </g>
+    <path d="M300 300 L600 300 L612 372 L586 846 L492 846 L466 520 L434 520 L408 846 L314 846 L288 372 Z" fill="none" stroke="rgba(30,22,14,.18)" stroke-width="2.5" stroke-linejoin="round"/>
+    <g>
+      <rect x="300" y="300" width="300" height="46" fill="rgba(0,0,0,.12)"/>
+      <path d="M300 346 L600 346" stroke="rgba(0,0,0,.18)" stroke-width="2"/>
+      <path d="M450 346 L450 520" stroke="rgba(0,0,0,.18)" stroke-width="2"/>
+      <path d="M314 846 L408 846 M492 846 L586 846" stroke="rgba(255,255,255,.30)" stroke-width="3" stroke-dasharray="6 5"/>
+      <path d="M330 350 L330 380 M570 350 L570 380" stroke="rgba(0,0,0,.22)" stroke-width="8" stroke-linecap="round"/></g>
+  </g>
+</svg>

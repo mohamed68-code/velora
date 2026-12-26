@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EDE3D3"/><stop offset="1" stop-color="#DFD2BC"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.40" cy="0.30" r="0.66">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fabric" x1="0.12" y1="0.02" x2="0.86" y2="1">
+      <stop offset="0" stop-color="#e1d3b9"/><stop offset="0.42" stop-color="#D6C3A1"/><stop offset="1" stop-color="#968971"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="26"/></filter>
+    <filter id="foldBlur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="12"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="7"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <clipPath id="clip"><path d="M226 720 C226 686 250 664 300 652 L404 626 C452 614 480 578 520 556 C556 536 596 540 620 566 L668 616 C690 640 700 676 698 706 L694 732 L232 732 Z"/></clipPath>
+  </defs>
+  <rect width="900" height="1100" fill="url(#bg)"/>
+  <rect width="900" height="1100" fill="url(#glow)"/>
+  <g opacity="0.5">
+    <ellipse cx="450" cy="892" rx="270" ry="46" fill="#3a2e20" opacity="0.22" filter="url(#soft)"/>
+    <ellipse cx="450" cy="878" rx="150" ry="26" fill="#2b2116" opacity="0.28" filter="url(#soft)"/>
+  </g>
+  <g transform="translate(450 560) scale(1.16) translate(-450 -560)">
+    <g clip-path="url(#clip)">
+      <rect x="0" y="0" width="900" height="1100" fill="url(#fabric)"/>
+      <g filter="url(#foldBlur)">
+      <ellipse cx="300" cy="690" rx="60" ry="30" fill="rgba(255,255,255,.10)"/></g>
+      <rect x="0" y="0" width="900" height="1100" fill="url(#sheen)"/>
+      <rect x="0" y="0" width="900" height="1100" filter="url(#grain)" opacity="0.10"/>
+    </g>
+    <path d="M226 720 C226 686 250 664 300 652 L404 626 C452 614 480 578 520 556 C556 536 596 540 620 566 L668 616 C690 640 700 676 698 706 L694 732 L232 732 Z" fill="none" stroke="rgba(30,22,14,.18)" stroke-width="2.5" stroke-linejoin="round"/>
+    <g>
+      <path d="M226 732 L698 732 C702 758 690 782 662 786 L264 788 C240 782 228 758 226 732 Z" fill="rgba(28,26,24,.85)"/>
+      <path d="M232 744 L694 744" stroke="rgba(255,255,255,.18)" stroke-width="2"/>
+      <path d="M300 652 C330 690 386 706 470 700" fill="none" stroke="rgba(0,0,0,.14)" stroke-width="3"/>
+      <path d="M344 636 L392 700 M396 620 L444 686 M448 604 L494 672 M500 588 L544 656" stroke="rgba(0,0,0,.22)" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="352" cy="630" r="4" fill="rgba(0,0,0,.35)"/>
+      <circle cx="404" cy="614" r="4" fill="rgba(0,0,0,.35)"/>
+      <circle cx="456" cy="598" r="4" fill="rgba(0,0,0,.35)"/>
+      <path d="M640 570 C662 590 676 612 684 640" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="3"/></g>
+  </g>
+</svg>

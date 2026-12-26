@@ -1,0 +1,103 @@
+/* VELORA - Home page - hero, trust strip, flash sale, category tiles, editorial sections
+   Loaded on: index.html */
+
+/* ---------- hero ---------- */
+.hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); background: var(--paper); }
+
+.hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; min-height: 620px; }
+
+.hero-copy { padding: clamp(40px, 6vw, 92px) clamp(24px, 5vw, 80px); display: flex; flex-direction: column; justify-content: center; }
+
+.hero-copy h1 { margin: 18px 0 22px; }
+
+.hero-copy h1 em { font-style: italic; color: var(--clay); }
+
+.hero-copy p { max-width: 44ch; color: var(--ink-soft); font-size: 1.02rem; }
+
+.hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 16px; }
+
+.hero-meta { display: flex; gap: 28px; margin-top: 46px; padding-top: 22px; border-top: 1px solid var(--line); font-size: .78rem; color: var(--muted); }
+
+.hero-meta b { display: block; font-family: var(--serif); font-size: 1.1rem; color: var(--ink); }
+
+.hero-visual { position: relative; background: linear-gradient(160deg, #EFE4D2, #E3D3BB 60%, #D9C6A9); overflow: hidden; }
+
+.hero-visual img { width: 100%; height: 100%; object-fit: contain; background: #F4ECDE; }
+
+.hero-visual .float-card {
+  position: absolute; left: 24px; bottom: 24px; background: rgba(255,252,246,.94);
+  padding: 16px 20px; box-shadow: var(--shadow-md); max-width: 260px; backdrop-filter: blur(6px);
+}
+
+.hero-visual .float-card .eyebrow { margin-bottom: 4px; }
+
+.hero-visual .float-card strong { font-family: var(--serif); font-size: 1.05rem; font-weight: 400; }
+
+/* ---------- marquee / trust strip ---------- */
+.trust-strip { border-bottom: 1px solid var(--line); background: var(--paper); }
+
+.trust-strip ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin: 0; padding: 0; list-style: none; }
+
+.trust-strip li { padding: 20px 22px; border-right: 1px solid var(--line); font-size: .78rem; letter-spacing: .06em; color: var(--muted); text-align: center; }
+
+.trust-strip li:last-child { border-right: 0; }
+
+.trust-strip b { display: block; color: var(--ink); font-family: var(--serif); font-size: .98rem; letter-spacing: 0; margin-bottom: 2px; }
+
+/* ---------- flash sale ---------- */
+.flash-band { background: var(--forest); color: #F3EEE3; }
+
+.flash-inner { display: grid; grid-template-columns: .9fr 1.1fr; gap: 40px; align-items: center; padding: 44px 0; }
+
+.flash-band h2 { color: #fff; margin: 6px 0 10px; }
+
+.flash-band p { color: #CFC9B9; margin: 0; }
+
+.countdown { display: flex; gap: 14px; margin-top: 22px; }
+
+.countdown div { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); padding: 10px 14px; min-width: 66px; text-align: center; }
+
+.countdown b { display: block; font-family: var(--serif); font-size: 1.5rem; line-height: 1; }
+
+.countdown span { font-size: .62rem; letter-spacing: .18em; text-transform: uppercase; color: #C7C1B2; }
+
+.flash-products { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+
+.flash-products .mini-card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); }
+
+.flash-products .mini-card img { aspect-ratio: 4/5; object-fit: cover; width: 100%; }
+
+.flash-products .mini-card .body { padding: 12px 14px; }
+
+.flash-products .mini-card h4 { font-size: .95rem; margin: 0 0 4px; color: #fff; font-weight: 400; }
+
+.flash-products .price { color: #E9C9A3; }
+
+/* ---------- categories ---------- */
+.cat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+
+.cat-tile { position: relative; overflow: hidden; background: #EFE6D6; aspect-ratio: 3/4; display: block; }
+
+.cat-tile img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+
+.cat-tile:hover img { transform: scale(1.05); }
+
+.cat-tile .label { position: absolute; inset: auto 0 0 0; padding: 22px; background: linear-gradient(transparent, rgba(20,19,15,.62)); color: #fff; }
+
+.cat-tile .label span { font-size: .68rem; letter-spacing: .18em; text-transform: uppercase; opacity: .8; }
+
+.cat-tile .label h3 { margin: 4px 0 0; color: #fff; font-size: 1.25rem; }
+
+@media (max-width: 1080px) {
+  .cat-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-visual { min-height: 380px; }
+  .flash-inner { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) {
+  .trust-strip ul { grid-template-columns: 1fr 1fr; }
+  .trust-strip li:nth-child(2) { border-right: 0; }
+  .flash-products { grid-template-columns: 1fr 1fr; }
+  .hero-meta { gap: 18px; flex-wrap: wrap; }
+}

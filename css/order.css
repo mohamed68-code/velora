@@ -1,0 +1,23 @@
+/* VELORA - Order confirmation and tracking page
+   Loaded on: order.html */
+
+/* ---------- order / tracking ---------- */
+.track-layout { padding: 40px 0 80px; }
+
+.track-head { background: var(--paper); border: 1px solid var(--line); padding: 32px; margin-bottom: 28px; }
+
+.track-head h1 { font-size: clamp(1.7rem, 3vw, 2.4rem); margin: 6px 0 8px; }
+
+.timeline { list-style: none; margin: 0; padding: 0; }
+
+.timeline li { display: grid; grid-template-columns: 26px 1fr; gap: 16px; padding-bottom: 26px; position: relative; }
+
+.timeline li:not(:last-child)::before { content: ""; position: absolute; left: 12px; top: 22px; bottom: 0; width: 1px; background: var(--line-strong); }
+
+.timeline .dot { width: 25px; height: 25px; border-radius: 50%; border: 1px solid var(--line-strong); display: grid; place-items: center; background: var(--paper); font-size: .7rem; color: var(--muted); z-index: 1; }
+
+.timeline li.done .dot { background: var(--ink); border-color: var(--ink); color: #fff; }
+
+.timeline .when { font-size: .76rem; color: var(--muted); }
+
+.timeline b { font-weight: 500; text-transform: capitalize; }

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EDE3D3"/><stop offset="1" stop-color="#DFD2BC"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.40" cy="0.30" r="0.66">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fabric" x1="0.12" y1="0.02" x2="0.86" y2="1">
+      <stop offset="0" stop-color="#926167"/><stop offset="0.42" stop-color="#6C2A31"/><stop offset="1" stop-color="#4c1d22"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="26"/></filter>
+    <filter id="foldBlur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="12"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="7"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <clipPath id="clip"><path d="M344 300 L556 300 L596 340 L586 520 L648 862 L252 862 L314 520 L304 340 Z"/></clipPath>
+  </defs>
+  <rect width="900" height="1100" fill="url(#bg)"/>
+  <rect width="900" height="1100" fill="url(#glow)"/>
+  <g opacity="0.5">
+    <ellipse cx="450" cy="892" rx="270" ry="46" fill="#3a2e20" opacity="0.22" filter="url(#soft)"/>
+    <ellipse cx="450" cy="878" rx="150" ry="26" fill="#2b2116" opacity="0.28" filter="url(#soft)"/>
+  </g>
+  <g transform="translate(450 560) scale(1.16) translate(-450 -560)">
+    <g clip-path="url(#clip)">
+      <rect x="0" y="0" width="900" height="1100" fill="url(#fabric)"/>
+      <g filter="url(#foldBlur)">
+      <path d="M360 540 L300 856" stroke="rgba(0,0,0,.10)" stroke-width="26"/>
+      <path d="M540 540 L600 856" stroke="rgba(0,0,0,.10)" stroke-width="26"/>
+      <ellipse cx="450" cy="430" rx="70" ry="90" fill="rgba(255,255,255,.10)"/></g>
+      <rect x="0" y="0" width="900" height="1100" fill="url(#sheen)"/>
+      <rect x="0" y="0" width="900" height="1100" filter="url(#grain)" opacity="0.10"/>
+    </g>
+    <path d="M344 300 L556 300 L596 340 L586 520 L648 862 L252 862 L314 520 L304 340 Z" fill="none" stroke="rgba(30,22,14,.18)" stroke-width="2.5" stroke-linejoin="round"/>
+    <g>
+      <path d="M384 302 L368 240" stroke="rgba(0,0,0,.38)" stroke-width="10" stroke-linecap="round"/>
+      <path d="M516 302 L532 240" stroke="rgba(0,0,0,.38)" stroke-width="10" stroke-linecap="round"/>
+      <path d="M312 524 L588 524" stroke="rgba(0,0,0,.14)" stroke-width="3"/>
+      <path d="M252 862 L648 862" stroke="rgba(255,255,255,.32)" stroke-width="2" stroke-dasharray="6 5"/></g>
+  </g>
+</svg>

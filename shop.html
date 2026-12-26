@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop all pieces · VELORA</title>
+<link rel="icon" href="img/atelier-wool-coat-camel.svg">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main>
+  <section class="shop-head">
+    <div class="wrap">
+      <span class="eyebrow" id="shop-eyebrow">The collection</span>
+      <h1 id="shop-title">Shop all pieces</h1>
+      <p class="muted" id="shop-subtitle">28 pieces across outerwear, knitwear, dresses, footwear and leather goods.</p>
+    </div>
+  </section>
+
+  <div class="wrap shop-layout">
+    <aside class="filters" id="filters">
+      <div class="filter-group">
+        <h4>Category</h4>
+        <div class="filter-list" id="filter-categories"></div>
+      </div>
+      <div class="filter-group">
+        <h4>Size</h4>
+        <div class="size-chips" id="filter-sizes"></div>
+      </div>
+      <div class="filter-group">
+        <h4>Colour</h4>
+        <div class="color-chips" id="filter-colors"></div>
+      </div>
+      <div class="filter-group">
+        <h4>Price (EGP)</h4>
+        <div class="price-inputs">
+          <input class="input" type="number" id="filter-min" placeholder="Min" min="0">
+          <span class="muted">-</span>
+          <input class="input" type="number" id="filter-max" placeholder="Max" min="0">
+        </div>
+        <button class="btn btn-ghost btn-sm" id="apply-price" style="margin-top:10px;width:100%">Apply</button>
+      </div>
+      <div class="filter-group" style="border-bottom:0">
+        <label style="display:flex;gap:9px;align-items:center;font-size:.86rem">
+          <input type="checkbox" id="filter-stock" style="accent-color:#14130F"> In stock only
+        </label>
+        <button class="btn-link" id="clear-filters" style="margin-top:14px">Clear all filters</button>
+      </div>
+    </aside>
+
+    <section>
+      <div class="shop-toolbar">
+        <div class="row" style="gap:10px">
+          <button class="btn btn-ghost btn-sm" id="toggle-filters" style="display:none">Filters</button>
+          <span class="muted" id="result-count">Loading…</span>
+        </div>
+        <div class="row" style="gap:10px">
+          <div class="search-field">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" id="shop-search" placeholder="Search pieces" aria-label="Search">
+          </div>
+          <select class="select" id="sort-select" aria-label="Sort">
+            <option value="featured">Featured</option>
+            <option value="newest">Newest</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="rating">Top rated</option>
+            <option value="bestselling">Best selling</option>
+          </select>
+        </div>
+      </div>
+      <div class="active-filters" id="active-filters"></div>
+      <div class="product-grid" id="product-grid"></div>
+      <div id="empty-slot"></div>
+      <div class="pagination" id="pagination"></div>
+    </section>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+<div id="cart-drawer"></div>
+
+<script src="js/data.js"></script>
+<script src="js/db.js"></script>
+<script src="js/seed.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/shop.js"></script>
+</body>
+</html>

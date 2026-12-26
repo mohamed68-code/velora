@@ -1,0 +1,35 @@
+/* VELORA - Checkout page - steps, saved addresses, delivery and payment
+   Loaded on: checkout.html */
+
+/* ---------- checkout ---------- */
+.checkout-layout { display: grid; grid-template-columns: 1.25fr .8fr; gap: 56px; padding: 40px 0 80px; align-items: start; }
+
+.step { border-bottom: 1px solid var(--line); padding: 26px 0; }
+
+.step:first-child { padding-top: 0; }
+
+.step-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 18px; }
+
+.step-num { width: 26px; height: 26px; border-radius: 50%; background: var(--ink); color: #fff; display: grid; place-items: center; font-size: .72rem; }
+
+.step-head h2 { font-size: 1.25rem; margin: 0; }
+
+.saved-address { border: 1px solid var(--line-strong); padding: 16px; display: grid; gap: 4px; cursor: pointer; background: var(--paper); }
+
+.saved-address.on { border-color: var(--ink); box-shadow: 0 0 0 2px rgba(20,19,15,.08); }
+
+.saved-address strong { font-size: .9rem; }
+
+.saved-address span { font-size: .84rem; color: var(--muted); }
+
+.radio-card { display: flex; gap: 14px; align-items: flex-start; border: 1px solid var(--line-strong); padding: 16px; background: var(--paper); cursor: pointer; margin-bottom: 10px; }
+
+.radio-card.on { border-color: var(--ink); }
+
+.radio-card input { margin-top: 3px; accent-color: var(--ink); }
+
+.radio-card .price { margin-left: auto; font-size: .95rem; }
+
+.demo-banner { background: #FFF4E2; border: 1px solid #E9D2A8; padding: 12px 14px; font-size: .82rem; color: #6E5423; margin-bottom: 16px; display: flex; gap: 10px; }
+
+.demo-banner b { color: #4E3A14; }

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My account · VELORA</title>
+<link rel="icon" href="img/atelier-wool-coat-camel.svg">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/account.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap">
+  <div class="shop-head" style="border-bottom:0;padding-bottom:0">
+    <span class="eyebrow" id="account-eyebrow">My account</span>
+    <h1 id="account-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Hello</h1>
+  </div>
+  <div class="account-layout">
+    <nav class="account-nav" id="account-nav">
+      <button data-tab="orders" class="on">Orders</button>
+      <button data-tab="wishlist">Wishlist</button>
+      <button data-tab="addresses">Addresses</button>
+      <button data-tab="profile">Profile</button>
+      <button id="logout-btn" style="margin-top:14px;color:#9E3B2F">Sign out</button>
+    </nav>
+    <section>
+      <div class="panel on" id="panel-orders"></div>
+      <div class="panel" id="panel-wishlist"></div>
+      <div class="panel" id="panel-addresses"></div>
+      <div class="panel" id="panel-profile"></div>
+    </section>
+  </div>
+</main>
+<div id="site-footer"></div>
+<div id="cart-drawer"></div>
+<script src="js/data.js"></script>
+<script src="js/db.js"></script>
+<script src="js/seed.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/account.js"></script>
+</body>
+</html>

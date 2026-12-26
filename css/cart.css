@@ -1,0 +1,28 @@
+/* VELORA - Cart page - line items and coupon box
+   Loaded on: cart.html */
+
+/* ---------- cart ---------- */
+.cart-layout { display: grid; grid-template-columns: 1.5fr .85fr; gap: 48px; padding: 40px 0 80px; align-items: start; }
+
+.cart-line { display: grid; grid-template-columns: 110px 1fr auto; gap: 18px; padding: 22px 0; border-bottom: 1px solid var(--line); align-items: start; }
+
+.cart-line img { width: 110px; aspect-ratio: 4/5; object-fit: cover; background: #F1E8D8; }
+
+.cart-line h3 { font-family: var(--sans); font-size: .98rem; font-weight: 500; margin: 0 0 4px; }
+
+.cart-line .meta { font-size: .8rem; color: var(--muted); margin-bottom: 12px; }
+
+.cart-line .line-actions { display: flex; align-items: center; gap: 16px; }
+
+.cart-line .remove { font-size: .76rem; color: var(--muted); background: none; border: 0; text-decoration: underline; text-underline-offset: 3px; }
+
+.coupon-form { display: flex; gap: 8px; margin: 18px 0; }
+
+.coupon-form input { flex: 1; }
+
+.applied-coupon { display: flex; justify-content: space-between; align-items: center; background: #EDF3EC; border: 1px solid #C9DCC9; padding: 10px 12px; font-size: .82rem; color: var(--success); }
+
+@media (max-width: 760px) {
+  .cart-line { grid-template-columns: 80px 1fr; }
+  .cart-line img { width: 80px; }
+}

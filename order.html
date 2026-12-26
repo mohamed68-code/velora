@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order tracking · VELORA</title>
+<link rel="icon" href="img/atelier-wool-coat-camel.svg">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/order.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap track-layout" id="track-root">
+  <div class="card" style="max-width:520px;margin:60px auto">
+    <h2>Track an order</h2>
+    <p class="muted">Enter the order number from your confirmation email.</p>
+    <form id="lookup-form">
+      <div class="field"><label>Order number</label><input id="lookup-number" placeholder="VLR-261226-AB12C"></div>
+      <div class="field"><label>Email used on the order</label><input id="lookup-email" type="email" placeholder="you@example.com"></div>
+      <button class="btn btn-block" type="submit">Find my order</button>
+    </form>
+    <p class="form-note" id="lookup-error" style="color:#9E3B2F"></p>
+  </div>
+</main>
+<div id="site-footer"></div>
+<div id="cart-drawer"></div>
+<script src="js/data.js"></script>
+<script src="js/db.js"></script>
+<script src="js/seed.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/order.js"></script>
+</body>
+</html>

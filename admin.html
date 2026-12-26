@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin dashboard · VELORA</title>
+<link rel="icon" href="img/atelier-wool-coat-camel.svg">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<div id="site-header"></div>
+<div class="admin-shell">
+  <aside class="admin-side">
+    <span class="logo">VELORA</span>
+    <div class="sub">Admin dashboard</div>
+    <nav id="admin-nav">
+      <button data-sec="overview" class="on">Overview</button>
+      <button data-sec="orders">Orders <span id="nav-orders-count" class="muted"></span></button>
+      <button data-sec="products">Products</button>
+      <button data-sec="inventory">Inventory</button>
+      <button data-sec="coupons">Coupons</button>
+      <button data-sec="promotions">Promotions</button>
+      <button data-sec="customers">Customers</button>
+    </nav>
+    <div class="side-foot">
+      <div id="admin-user"></div>
+      <a href="index.html">← Back to the store</a>
+      <a href="#" id="admin-logout">Sign out</a>
+      <div style="margin-top:10px" id="admin-storage"></div>
+    </div>
+  </aside>
+  <main class="admin-main" id="admin-main"></main>
+</div>
+<div id="site-footer"></div>
+<div id="cart-drawer"></div>
+<script src="js/data.js"></script>
+<script src="js/db.js"></script>
+<script src="js/seed.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

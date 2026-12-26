@@ -1,0 +1,37 @@
+/* VELORA - Account area - tabs, orders, wishlist, addresses, profile
+   Loaded on: account.html */
+
+/* ---------- account ---------- */
+.account-layout { display: grid; grid-template-columns: 210px 1fr; gap: 48px; padding: 40px 0 80px; align-items: start; }
+
+.account-nav { display: flex; flex-direction: column; gap: 2px; position: sticky; top: calc(var(--header-h) + 24px); }
+
+.account-nav button { text-align: left; background: none; border: 0; padding: 11px 14px; font-size: .84rem; color: var(--muted); border-left: 2px solid transparent; }
+
+.account-nav button.on { color: var(--ink); border-left-color: var(--ink); background: rgba(20,19,15,.03); }
+
+.account-nav button:hover { color: var(--ink); }
+
+.panel { display: none; }
+
+.panel.on { display: block; }
+
+.order-card { border: 1px solid var(--line); background: var(--paper); margin-bottom: 16px; }
+
+.order-card .top { display: flex; justify-content: space-between; gap: 16px; padding: 16px 20px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+
+.order-card .body { padding: 16px 20px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+
+.order-card img { width: 62px; aspect-ratio: 4/5; object-fit: cover; background: #F1E8D8; }
+
+.addr-card { border: 1px solid var(--line); padding: 18px; background: var(--paper); }
+
+.addr-card .row-between { margin-bottom: 8px; }
+
+.addr-card .default-tag { font-size: .64rem; letter-spacing: .14em; text-transform: uppercase; color: var(--clay); }
+
+@media (max-width: 1080px) {
+  .account-nav { position: static; flex-direction: row; overflow-x: auto; }
+  .account-nav button { border-left: 0; border-bottom: 2px solid transparent; white-space: nowrap; }
+  .account-nav button.on { border-left: 0; border-bottom-color: var(--ink); }
+}

@@ -1,0 +1,69 @@
+/* VELORA - Product page - gallery, colour and size options, accordions
+   Loaded on: product.html */
+
+/* ---------- product detail ---------- */
+.pdp { display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; padding: 40px 0 70px; align-items: start; }
+
+.gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+.gallery img { width: 100%; background: #F1E8D8; aspect-ratio: 4/5; object-fit: cover; }
+
+.gallery img:first-child { grid-column: 1 / -1; aspect-ratio: 4/5; }
+
+.pdp-info { position: sticky; top: calc(var(--header-h) + 24px); }
+
+.pdp-info h1 { font-size: clamp(1.9rem, 3vw, 2.7rem); margin: 10px 0 10px; }
+
+.pdp-price { display: flex; align-items: baseline; gap: 12px; margin: 14px 0 20px; }
+
+.pdp-price .price { font-size: 1.5rem; }
+
+.pdp-desc { color: var(--ink-soft); }
+
+.option-block { margin: 22px 0; }
+
+.option-block .label-row { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
+
+.option-block .label-row b { font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 600; }
+
+.option-block .label-row span { font-size: .78rem; color: var(--muted); }
+
+.size-btn { min-width: 52px; padding: 11px 12px; border: 1px solid var(--line-strong); background: var(--paper); font-size: .82rem; }
+
+.size-btn:hover:not([disabled]) { border-color: var(--ink); }
+
+.size-btn.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+.size-btn[disabled] { color: #BDB4A3; background: repeating-linear-gradient(135deg, #F4EEE2, #F4EEE2 6px, #EDE5D6 6px, #EDE5D6 12px); cursor: not-allowed; }
+
+.buy-row { display: flex; gap: 12px; margin-top: 8px; align-items: stretch; }
+
+.buy-row .btn { flex: 1; }
+
+.pdp-meta { display: flex; flex-direction: column; gap: 12px; margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--line); font-size: .84rem; color: var(--muted); }
+
+.pdp-meta div { display: flex; gap: 10px; align-items: flex-start; }
+
+.pdp-meta svg { width: 17px; height: 17px; stroke: var(--clay); fill: none; stroke-width: 1.5; flex: none; margin-top: 2px; }
+
+.accordion { border-top: 1px solid var(--line); margin-top: 24px; }
+
+.accordion details { border-bottom: 1px solid var(--line); }
+
+.accordion summary { padding: 16px 0; cursor: pointer; font-size: .74rem; letter-spacing: .16em; text-transform: uppercase; list-style: none; display: flex; justify-content: space-between; }
+
+.accordion summary::-webkit-details-marker { display: none; }
+
+.accordion ul { margin: 0 0 18px; padding-left: 18px; color: var(--ink-soft); font-size: .88rem; }
+
+.accordion li { margin-bottom: 6px; }
+
+@media (max-width: 1080px) {
+  .pdp { grid-template-columns: 1fr; gap: 30px; }
+  .pdp-info { position: static; }
+}
+
+@media (max-width: 760px) {
+  .gallery { grid-template-columns: 1fr; }
+  .gallery img:first-child { aspect-ratio: 4/5; }
+}

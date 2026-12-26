@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VELORA - Modern wardrobe pieces</title>
+<meta name="description" content="VELORA is a demo e-commerce storefront: coats, knitwear, dresses, footwear and leather goods.">
+<link rel="icon" href="img/atelier-wool-coat-camel.svg">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main>
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Winter 2026 · The Atelier Collection</span>
+        <h1>Clothes that stay<br>in your life <em>for years</em>.</h1>
+        <p>Small-run pieces cut from Italian wool, Egyptian cotton and vegetable-tanned leather. Made to be worn hard, repaired, and kept.</p>
+        <div class="hero-actions">
+          <a class="btn" href="shop.html">Shop the collection</a>
+          <a class="btn btn-ghost" href="shop.html?tag=sale">See what is on sale</a>
+        </div>
+        <div class="hero-meta">
+          <div><b>28</b> pieces in stock</div>
+          <div><b>7</b> categories</div>
+          <div><b>Free</b> returns for 30 days</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="img/atelier-wool-coat-camel.svg" alt="Atelier Wool Coat in camel">
+        <div class="float-card">
+          <div class="eyebrow">The piece everyone asks about</div>
+          <strong>Atelier Wool Coat</strong>
+          <div class="muted" style="font-size:.8rem;margin-top:4px">Double-faced Italian wool · from 6,450 EGP</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust-strip">
+    <div class="wrap">
+      <ul>
+        <li><b>Free delivery</b>On orders over 1,500 EGP</li>
+        <li><b>30-day returns</b>No questions, no postage</li>
+        <li><b>Secure checkout</b>Demo mode - no real charge</li>
+        <li><b>Made in small runs</b>Cairo &amp; Porto workshops</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="flash-band" id="flash-section" hidden>
+    <div class="wrap flash-inner">
+      <div>
+        <span class="eyebrow" style="color:#C7C1B2">Limited time</span>
+        <h2 id="flash-title">Flash sale</h2>
+        <p id="flash-subtitle"></p>
+        <div class="countdown" id="countdown">
+          <div><b id="cd-h">00</b><span>Hours</span></div>
+          <div><b id="cd-m">00</b><span>Min</span></div>
+          <div><b id="cd-s">00</b><span>Sec</span></div>
+        </div>
+      </div>
+      <div class="flash-products" id="flash-products"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Shop by category</span>
+          <h2>Built around seven essentials</h2>
+        </div>
+        <a class="section-link" href="shop.html">View everything</a>
+      </div>
+      <div class="cat-grid" id="cat-grid"></div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">The edit</span>
+          <h2>Featured this season</h2>
+          <p>Chosen by the studio: the pieces we would keep if we could only keep four.</p>
+        </div>
+        <a class="section-link" href="shop.html?tag=featured">All featured</a>
+      </div>
+      <div class="product-grid" id="featured-grid"></div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="promo-pair" id="promo-banners" style="display:grid;grid-template-columns:1fr 1fr;gap:18px"></div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Most wanted</span>
+          <h2>Best sellers</h2>
+        </div>
+        <a class="section-link" href="shop.html?tag=bestseller">Shop best sellers</a>
+      </div>
+      <div class="product-grid" id="bestseller-grid"></div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="card" style="display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center;padding:44px">
+        <div>
+          <span class="eyebrow">New in</span>
+          <h2 style="margin-top:8px">The newest arrivals</h2>
+          <p class="muted">Fresh from the workshop, in limited quantities. When a run sells out we do not always make it again.</p>
+          <a class="btn btn-ghost" href="shop.html?tag=new">See new arrivals</a>
+        </div>
+        <div class="product-grid" id="new-grid" style="grid-template-columns:1fr 1fr;gap:14px"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<div id="cart-drawer"></div>
+
+<script src="js/data.js"></script>
+<script src="js/db.js"></script>
+<script src="js/seed.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
